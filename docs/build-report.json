@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "application": "EnergyLens",
+    "seed": 2027,
+    "start": "2026-01-01",
+    "end": "2026-04-30",
+    "baseline_end": "2026-02-11",
+    "quality": {
+      "valid": true,
+      "rows": 8640,
+      "unique_keys": 8640,
+      "expected_rows": 8640,
+      "coverage_pct": 100.0,
+      "errors": []
+    },
+    "threshold": 4.6,
+    "coefficients": {
+      "ATLAS": 2.312,
+      "BEACON": 3.219,
+      "COVE": 1.592
+    },
+    "robust_spreads": {
+      "ATLAS": 1.75,
+      "BEACON": 1.75,
+      "COVE": 1.75
+    }
+  },
+  "evaluation": {
+    "test_rows": 5616,
+    "tp": 44,
+    "fp": 2,
+    "fn": 9,
+    "tn": 5561,
+    "precision": 0.9565,
+    "recall": 0.8302,
+    "f1": 0.8889,
+    "false_positive_rate": 0.00036,
+    "evaluation_note": "Chronological holdout; ground truth is injected synthetic event labels, not real field validation."
+  }
+}

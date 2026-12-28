@@ -1,0 +1,73 @@
+{
+  "filters": {
+    "building": "ALL",
+    "start": "2026-01-01",
+    "end": "2026-04-30"
+  },
+  "kpi": {
+    "records": 8640,
+    "total_kwh": 394790.5,
+    "illustrative_cost_inr": 2816706.45,
+    "baseline_kwh": 393478.21,
+    "night_pct": 14.65,
+    "peak_tariff_pct": 20.45,
+    "anomalies": 46,
+    "holdout_rows": 5616,
+    "flagged_positive_deviation_kwh": 1269.78,
+    "ts": "2026-04-16T17:00:00",
+    "coincident_peak_kw": 330.348,
+    "load_factor_pct": 41.5
+  },
+  "buildings": [
+    {
+      "building_id": "BEACON",
+      "name": "Beacon \u00b7 Lab",
+      "floor_area_m2": 2600,
+      "kwh": 156611.06,
+      "peak_kw": 159.87,
+      "intensity_kwh_m2": 60.235,
+      "flags": 11,
+      "night_pct": 16.83
+    },
+    {
+      "building_id": "ATLAS",
+      "name": "Atlas \u00b7 Office",
+      "floor_area_m2": 4000,
+      "kwh": 144432.94,
+      "peak_kw": 156.9,
+      "intensity_kwh_m2": 36.108,
+      "flags": 18,
+      "night_pct": 12.94
+    },
+    {
+      "building_id": "COVE",
+      "name": "Cove \u00b7 Service Hub",
+      "floor_area_m2": 3200,
+      "kwh": 93746.5,
+      "peak_kw": 117.88,
+      "intensity_kwh_m2": 29.296,
+      "flags": 17,
+      "night_pct": 13.64
+    }
+  ],
+  "time_of_use": [
+    {
+      "window": "Off-peak",
+      "tariff_inr": 4.8,
+      "kwh": 42931.34,
+      "illustrative_cost_inr": 206070.42
+    },
+    {
+      "window": "Standard",
+      "tariff_inr": 6.8,
+      "kwh": 271120.75,
+      "illustrative_cost_inr": 1843621.11
+    },
+    {
+      "window": "Peak",
+      "tariff_inr": 9.5,
+      "kwh": 80738.41,
+      "illustrative_cost_inr": 767014.91
+    }
+  ]
+}

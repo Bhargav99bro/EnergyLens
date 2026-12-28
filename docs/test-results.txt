@@ -1,0 +1,38 @@
+test_css (test_http.HttpTests.test_css) ... ok
+test_csv (test_http.HttpTests.test_csv) ... ok
+test_dashboard (test_http.HttpTests.test_dashboard) ... ok
+test_filter (test_http.HttpTests.test_filter) ... ok
+test_home (test_http.HttpTests.test_home) ... ok
+test_info (test_http.HttpTests.test_info) ... ok
+test_js (test_http.HttpTests.test_js) ... ok
+test_not_found (test_http.HttpTests.test_not_found) ... ok
+test_wrong_date (test_http.HttpTests.test_wrong_date) ... ok
+test_wrong_host (test_http.HttpTests.test_wrong_host) ... ok
+test_cost_formula (test_pipeline.PipelineTests.test_cost_formula) ... ok
+test_coverage (test_pipeline.PipelineTests.test_coverage) ... ok
+test_duplicate (test_pipeline.PipelineTests.test_duplicate) ... ok
+test_eval_totals (test_pipeline.PipelineTests.test_eval_totals) ... ok
+test_expected_population (test_pipeline.PipelineTests.test_expected_population) ... ok
+test_invalid_building (test_pipeline.PipelineTests.test_invalid_building) ... ok
+test_invalid_dates (test_pipeline.PipelineTests.test_invalid_dates) ... ok
+test_labels_not_used_for_selection (test_pipeline.PipelineTests.test_labels_not_used_for_selection) ... ok
+test_missing (test_pipeline.PipelineTests.test_missing) ... ok
+test_negative (test_pipeline.PipelineTests.test_negative) ... ok
+test_no_holdout_leakage (test_pipeline.PipelineTests.test_no_holdout_leakage) ... ok
+test_no_training_flags (test_pipeline.PipelineTests.test_no_training_flags) ... ok
+test_nonfinite (test_pipeline.PipelineTests.test_nonfinite) ... ok
+test_primary_key (test_pipeline.PipelineTests.test_primary_key) ... ok
+test_refuse_unrelated_db (test_pipeline.PipelineTests.test_refuse_unrelated_db) ... ok
+test_reproducible (test_pipeline.PipelineTests.test_reproducible) ... ok
+test_safe_rebuild (test_pipeline.PipelineTests.test_safe_rebuild) ... ok
+test_single_building_range (test_pipeline.PipelineTests.test_single_building_range) ... ok
+test_site_totals (test_pipeline.PipelineTests.test_site_totals) ... ok
+test_sql_peaks (test_pipeline.PipelineTests.test_sql_peaks) ... ok
+test_tariff_boundary (test_pipeline.PipelineTests.test_tariff_boundary) ... ok
+test_training_count (test_pipeline.PipelineTests.test_training_count) ... ok
+test_training_no_labels (test_pipeline.PipelineTests.test_training_no_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 13.078s
+
+OK

@@ -1,0 +1,9 @@
+EnergyLens: http://127.0.0.1:45303
+HTTP 200 / 4130 bytes
+HTTP 200 /app.js 6089 bytes
+HTTP 200 /app.css 5498 bytes
+HTTP 200 /api/info 929 bytes
+HTTP 200 /api/dashboard 24141 bytes
+HTTP 200 /api/dashboard?building=BEACON&start=2026-04-01&end=2026-04-03 4933 bytes
+HTTP 200 /api/export?building=BEACON 3544 bytes
+Fresh-data CLI launch and HTTP smoke passed.
